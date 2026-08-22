@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-natural-bg: #F5F5F0;
+  --color-natural-text: #3D3D3D;
+  --color-natural-sage: #5A5A40;
+  --color-natural-sage-hover: #4A4A30;
+  --color-natural-sage-light: #F9F9F6;
+  --color-natural-muted: #8A8A70;
+  --color-natural-border: #E5E2D9;
+  --color-natural-border-dark: #D1CFC4;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-natural-bg);
+  color: var(--color-natural-text);
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+}
