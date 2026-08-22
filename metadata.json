@@ -1,0 +1,6 @@
+{
+  "name": "AI Recipe Planner",
+  "description": "Scan or list kitchen ingredients to generate customized recipes matching your diet and nutritional goals using Gemini API.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
