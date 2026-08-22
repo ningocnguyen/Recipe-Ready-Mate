@@ -1,4 +1,27 @@
 <div align="center">
+  <h1>🍳 Recipe Ready Mate</h1>
+  <p>An AI-powered recipe companion that transforms your everyday ingredients into personalized, zero-waste meal ideas.</p>
+</div>
+<div align="center">
+
+</div>
+
+## 🛠️ Tech Stack
+
+![React](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gen_AI_SDK-8E75B2?style=for-the-badge&logo=google&logoColor=white)
+
+## Core Features
+
+* 📸 **Ingredient scanning:** Upload or snap photos of groceries and fridge contents for automatic item detection.
+* ✍️ **Custom pantry input:** Add, edit, and manage on-hand pantry staples effortlessly.
+* 🥗 **Dietary personalization:** Filter recipes by meal type, preferences, and dietary restrictions.
+* ⚡ **Fluid UI & animation:** Built with modern React 19, Motion, and Lucide icons for a fast, responsive user experience.
 
 </div>
 
